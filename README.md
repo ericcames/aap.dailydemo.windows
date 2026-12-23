@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repository is archived. Its replacement is [sales.demos](https://github.com/ericcames/sales.demos).**
+>
+> The Windows demo is maintained there, for OpenShift Virtualization and AWS. Start with the
+> [README](https://github.com/ericcames/sales.demos#readme).
+>
+> The ServiceNow steps have not moved yet. They are planned in
+> [ericcames/sales.demos#243](https://github.com/ericcames/sales.demos/issues/243).
+> This repository stays readable, but gets no more updates.
+
 Ansible Automation Platform Daily Demo for Windows
 =========
 A demo designed to showcase many of the use cases that people are looking for.  We are using the workflow visualizer to show how the various building blocks are put together and enable the delivery on demand of a custom website.  The playbooks call roles, the roles allow for ease of sharing the code and also allow for documentation of the various things needed in each role. The demo is designed to be integrated with an IT Service Management (ITSM) system.  Everything will be documented in ITSM system via the skillfull use of automation.  Check out the video below to see that "the art of the possible."
